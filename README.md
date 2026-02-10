@@ -2,61 +2,101 @@
 
 This project is a React-based frontend for the Telegram String Games application.
 
-## 📅 GitHub Push Planner (5-Day Schedule)
+## 📅 GitHub Push Planner (5-Day Schedule with Branching)
 
-To ensure a structured and manageable upload to GitHub, follow this 5-day plan. Each day focuses on a specific aspect of the application, from foundation to core features.
+This plan uses a **Feature Branch Workflow**. For each day, you will create a new branch, push your changes, merge them into the main branch, and then delete the temporary branch.
 
-### � Day 1: Foundation & Configuration
+### 🛠 Day 1: Foundation & Configuration
 
-**Goal:** Initialize the repository, set up ignore rules, dependencies, and core configurations.
+**Goal:** Initialize the project, set up ignore rules, dependencies, and core configurations.
 
-- **Initialize Git:**
-  - `git init`
-  - `git add .gitignore package.json package-lock.json README.md`
-  - `git commit -m "chore: initial project setup with dependencies and ignore rules"`
-
-- **App Configuration & Utils:**
-  - `git add src/Configs/`
-  - `git add src/reportWebVitals.js src/setupTests.js`
-  - `git commit -m "config: add app configurations, untility functions, and testing setup"`
-
-- **Push Day 1:**
-  - `git branch -M main`
-  - `git remote add origin <YOUR_REPO_URL>`
-  - `git push -u origin main`
+1.  **Create Branch:**
+    ```bash
+    git checkout -b feature/day1-foundation
+    ```
+2.  **Stage & Commit:**
+    ```bash
+    # Authentication & Configs
+    git add .gitignore package.json package-lock.json README.md
+    git add src/Configs/ src/reportWebVitals.js src/setupTests.js
+    git commit -m "chore: setup project foundation and configurations"
+    ```
+3.  **Push Branch:**
+    ```bash
+    git push -u origin feature/day1-foundation
+    ```
+4.  **Merge & Cleanup:**
+    ```bash
+    git checkout main
+    git merge feature/day1-foundation
+    git push origin main
+    git branch -d feature/day1-foundation
+    git push origin --delete feature/day1-foundation
+    ```
 
 ---
 
-### 🎨Dg Day 2: Basic Architecture & Assets
+### 🎨 Day 2: Basic Architecture & Assets
 
 **Goal:** Establish the application entry points, global state, and static assets.
 
-- **Public & Entry Points:**
-  - `git add public/`
-  - `git add src/index.js src/App.js src/App.test.js`
-  - `git commit -m "feat: add application entry points and public assets"`
+1.  **Create Branch:**
+    ```bash
+    git checkout -b feature/day2-architecture
+    ```
+2.  **Stage & Commit:**
 
-- **Global Context & Assets:**
-  - `git add src/Components/Context/`
-  - `git add src/assets/`
-  - `git add src/logo.svg`
-  - `git commit -m "feat: implement global context provider and static assets"`
+    ```bash
+    # Public Assets & Entry Points
+    git add public/
+    git add src/index.js src/App.js src/App.test.js
 
-- **Push Day 2:**
-  - `git push origin main`
+    # Context & Global Assets
+    git add src/Components/Context/ src/assets/ src/logo.svg
+    git commit -m "feat: setup basic architecture, context and assets"
+    ```
+
+3.  **Push Branch:**
+    ```bash
+    git push -u origin feature/day2-architecture
+    ```
+4.  **Merge & Cleanup:**
+    ```bash
+    git checkout main
+    git merge feature/day2-architecture
+    git push origin main
+    git branch -d feature/day2-architecture
+    git push origin --delete feature/day2-architecture
+    ```
 
 ---
 
 ### 🔐 Day 3: Authentication Module
 
-**Goal:** Implement the user authentication flow (Login, Signup, etc.).
+**Goal:** Implement the user authentication flow.
 
-- **Auth Components:**
-  - `git add src/Components/Auth/`
-  - `git commit -m "feat: implement authentication module (login, register)"`
-
-- **Push Day 3:**
-  - `git push origin main`
+1.  **Create Branch:**
+    ```bash
+    git checkout -b feature/day3-auth
+    ```
+2.  **Stage & Commit:**
+    ```bash
+    # Auth Components
+    git add src/Components/Auth/
+    git commit -m "feat: implement authentication module"
+    ```
+3.  **Push Branch:**
+    ```bash
+    git push -u origin feature/day3-auth
+    ```
+4.  **Merge & Cleanup:**
+    ```bash
+    git checkout main
+    git merge feature/day3-auth
+    git push origin main
+    git branch -d feature/day3-auth
+    git push origin --delete feature/day3-auth
+    ```
 
 ---
 
@@ -64,14 +104,29 @@ To ensure a structured and manageable upload to GitHub, follow this 5-day plan. 
 
 **Goal:** Build the main dashboard layout and shared UI components.
 
-- **Dashboard & Page Structure:**
-  - `git add src/Components/Dashboard/`
-  - `git add src/Components/PageNotFound.js`
-  - `git add src/Components/logoFavicon.js`
-  - `git commit -m "feat: add dashboard layout and common UI components"`
-
-- **Push Day 4:**
-  - `git push origin main`
+1.  **Create Branch:**
+    ```bash
+    git checkout -b feature/day4-dashboard
+    ```
+2.  **Stage & Commit:**
+    ```bash
+    # Dashboard & UI
+    git add src/Components/Dashboard/
+    git add src/Components/PageNotFound.js src/Components/logoFavicon.js
+    git commit -m "feat: add dashboard layout and shared UI"
+    ```
+3.  **Push Branch:**
+    ```bash
+    git push -u origin feature/day4-dashboard
+    ```
+4.  **Merge & Cleanup:**
+    ```bash
+    git checkout main
+    git merge feature/day4-dashboard
+    git push origin main
+    git branch -d feature/day4-dashboard
+    git push origin --delete feature/day4-dashboard
+    ```
 
 ---
 
@@ -79,16 +134,29 @@ To ensure a structured and manageable upload to GitHub, follow this 5-day plan. 
 
 **Goal:** Upload the core user interaction modules and finalize the codebase.
 
-- **User Module (Core Logic):**
-  - `git add src/Components/User/`
-  - `git commit -m "feat: add user features, game logic and interactions"`
-
-- **Final Polish:**
-  - `git add .` (Catches any remaining files)
-  - `git commit -m "chore: final polish and remaining files"`
-
-- **Push Day 5:**
-  - `git push origin main`
+1.  **Create Branch:**
+    ```bash
+    git checkout -b feature/day5-game-logic
+    ```
+2.  **Stage & Commit:**
+    ```bash
+    # User Module & Final Files
+    git add src/Components/User/
+    git add .
+    git commit -m "feat: add user features and game logic"
+    ```
+3.  **Push Branch:**
+    ```bash
+    git push -u origin feature/day5-game-logic
+    ```
+4.  **Merge & Cleanup:**
+    ```bash
+    git checkout main
+    git merge feature/day5-game-logic
+    git push origin main
+    git branch -d feature/day5-game-logic
+    git push origin --delete feature/day5-game-logic
+    ```
 
 ---
 
